@@ -1,0 +1,17 @@
+{
+  "nearExpiryDays": 3,
+  "topNRecommendation": 14,
+  "defaultPlanDays": 7,
+  "mealsPerDay": 2,
+  "maxMeatRatio": 0.6,
+  "minVegetableRatio": 0.3,
+  "shuffleSeed": 20261230,
+  "allowSubstitutes": true,
+  "enableStrictDedup": true,
+  "preferenceWeights": {
+    "favoriteTagWeight": 2.0,
+    "nearExpiryBonusWeight": 3.0,
+    "historyPenaltyWeight": 1.5,
+    "costBonusWeight": 0.5
+  }
+}
